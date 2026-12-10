@@ -3,11 +3,11 @@
 
 
 
-Olá! Sou Técnica em Informática formada pelo CEFET-MG – Campus Contagem. Tenho interesse em aprimorar minhas habilidades na área de tecnologia. 
+Olá! Sou Técnica em Informática formada pelo CEFET-MG, atual UFCIMG. Tenho interesse em aprimorar minhas habilidades na área de tecnologia. 
 
 ---
 
-### 📬 Meios de Contato
+## 📬 Meios de Contato
 
 
 <p align="center">
@@ -22,7 +22,7 @@ Olá! Sou Técnica em Informática formada pelo CEFET-MG – Campus Contagem. Te
 ---
 
 
-### 🤖 Tecnologias
+## 🤖 Tecnologias
 
 <p align="center">
   <img width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" title="C++"/>

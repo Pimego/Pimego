@@ -14,7 +14,8 @@ Olá! Sou Técnica em Informática formada pelo CEFET-MG, atual UFCIMG. Tenho in
   <a href="mailto:sophiapaula012@gmail.com">
     <img src="https://custom-icon-badges.demolab.com/badge/Email-EA4335?style=for-the-badge&logo=mail&logoColor=white&backgroundcolor=white" />
   </a>
-  <a href="SEU_LINKEDIN">
+  
+  <a href="https://www.linkedin.com/in/sophiaoliveira12">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -41,5 +42,3 @@ Olá! Sou Técnica em Informática formada pelo CEFET-MG, atual UFCIMG. Tenho in
   <img width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub"/>
   <img width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VS Code"/>
 </p>
-
----

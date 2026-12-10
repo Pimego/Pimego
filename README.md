@@ -1,7 +1,7 @@
 # 👩🏻‍💻 Sophia Oliveira
 
 <p align="center">
-		<strong> Olá, seja bem-vindo(a) ao meu perfil! </strong>
+  <img src="./assets/boas-vindas.svg" alt="Olá, seja bem-vindo(a) ao meu perfil!" />
 </p>
 
 <p align="center">

@@ -29,7 +29,7 @@ Tenho interesse em aprimorar minhas habilidades e explorar novas possibilidades 
 
 ### 🤖 Tecnologias
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,php,py,js,html,css,react,nodejs,mysql,supabase,git,github,vscode&theme=dark&perline=15" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,php,py,js,html,css,bootstrap,react,mysql,supabase,git,github,vscode&theme=dark&perline=15" alt="Tecnologias" />
 </p>
 
 ---

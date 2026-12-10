@@ -1,9 +1,7 @@
 # 👩🏻‍💻 Sophia Oliveira
 
 <p align="center">
-  <span style="color: #c792ea; font-family: monospace; font-size: 18px;">
-    <strong> Olá, seja bem-vindo(a) ao meu perfil!</strong>
-  </span>
+		<strong> Olá, seja bem-vindo(a) ao meu perfil! </strong>
 </p>
 
 <p align="center">
@@ -30,135 +28,8 @@ Tenho interesse em aprimorar minhas habilidades e explorar novas possibilidades 
 ---
 
 ### 🤖 Tecnologias
-
-
 <p align="center">
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
-      title="C++" 
-      alt="C++" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-      title="Java" 
-      alt="Java" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-      title="PHP" 
-      alt="PHP" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-      title="Python" 
-      alt="Python" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-      title="JavaScript" 
-      alt="JavaScript" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-      title="HTML" 
-      alt="HTML" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-      title="CSS" 
-      alt="CSS" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-      title="React Native" 
-      alt="React Native" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" 
-      title="Expo" 
-      alt="Expo" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-      title="Node.js" 
-      alt="Node.js" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-      title="MySQL" 
-      alt="MySQL" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" 
-      title="Supabase" 
-      alt="Supabase" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-      title="Git" 
-      alt="Git" 
-      style="display: block;" 
-    />
-  </div>
-  <div style="display: inline-block; background-color: #292d3e; border-radius: 10px; padding: 4px;">
-    <img 
-      width="35" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
-      title="VS Code" 
-      alt="VS Code" 
-      style="display: block;" 
-    />
-  </div>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,php,py,js,html,css,react,nodejs,mysql,supabase,git,github,vscode&theme=dark&perline=15" alt="Tecnologias" />
 </p>
 
 ---
@@ -167,12 +38,12 @@ Tenho interesse em aprimorar minhas habilidades e explorar novas possibilidades 
 
 <p align="center">
 <img 
-    width="49%" 
+    width="40%" 
     src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pimego&theme=material_palenight" 
     alt="Linguagens por repositório"
 />
 <img 
-    width="49%" 
+    width="40%" 
     src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pimego&theme=material_palenight" 
     alt="Linguagens por commits"
 />
@@ -180,7 +51,7 @@ Tenho interesse em aprimorar minhas habilidades e explorar novas possibilidades 
 
 <p align="center">
     <img 
-        width="98%" 
+        width="80%" 
         src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pimego&theme=material_palenight" 
         alt="Resumo do perfil GitHub"
     />
